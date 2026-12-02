@@ -13,8 +13,9 @@ variable "subnet_id" {
   description = "Subnet id of myec2"
 }
 
-variable "count" {
-  type        = string
+variable "instance_count" {
+  type        = number
+  default     = 1
   description = "Num of ec2 to be create"
 }
 
