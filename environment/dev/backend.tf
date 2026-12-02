@@ -8,7 +8,7 @@ terraform {
     backend "s3" {
     bucket = "abdul-3654"
     key    = "environment/dev/terrafrom.tfstate"
-    region = "ap-southeast-1"
+    region = "ap-southeast-2"
   }
 }
 
