@@ -3,7 +3,7 @@ pipeline{
 
     environment {
         ENV = "${env.BRANCH_NAME}"
-        TF_WIREDIR = "environments/${env.BRANCH_NAME}" 
+        TF_WIREDIR = "environment/${env.BRANCH_NAME}" 
     }
 
     stages{
@@ -26,7 +26,7 @@ pipeline{
                 dir("${TF_WIREDIR}"){
                     sh 'terraform plan -out=tfplan'
                     sh 'terraform show -no-color tfplan > plan.txt'
-                    sh 'cat tfplan.txt'
+                    sh 'cat plan.txt'
                 }
             }
         }
