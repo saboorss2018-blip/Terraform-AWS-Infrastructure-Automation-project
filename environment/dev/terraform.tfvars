@@ -1,0 +1,1 @@
+subnet_az = "ap-southeast-2a"
