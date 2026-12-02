@@ -1,3 +1,5 @@
 variable "subnet_az" {
-  type = string
+  description = "Availability Zone"
+  type        = string
+  default     = "ap-southeast-2a"
 }
